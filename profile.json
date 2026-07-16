@@ -1,0 +1,43 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "DaKing",
+  "slug": "daking",
+  "repo": "professor-ori-daking",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 20,
+  "active_days": 5,
+  "first_seen": "2026-03-05T00:08:24.541000+00:00",
+  "last_seen": "2026-03-12T10:36:13.740000+00:00",
+  "top_channels": [
+    {
+      "channel": "✨pitch-jam✨",
+      "messages": 19
+    },
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Defender",
+      "count": 9
+    },
+    {
+      "handle": "ExTenebrisLucet",
+      "count": 4
+    },
+    {
+      "handle": "ReggaeTurt",
+      "count": 1
+    },
+    {
+      "handle": "Shadow_Rebbe",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/daking?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.536091+00:00"
+}
